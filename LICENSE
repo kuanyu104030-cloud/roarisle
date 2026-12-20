@@ -1,0 +1,32 @@
+Noncommercial Source License 1.0
+
+Copyright © 2026 kuanyu104030-cloud. Commercial rights reserved.
+
+This license applies only to the original material in this repository that
+the rights holder is entitled to license. It does not cover third-party
+components, account data, private server code, credentials or hosted services.
+
+You may use, study, run, copy, modify, and redistribute the covered material
+and adaptations solely for noncommercial purposes. Keep this license and
+the copyright notice with all copies, identify material changes, and make
+adaptations available only on these same noncommercial terms. Do not imply
+official endorsement. No trademark rights are granted.
+
+No commercial use is authorized. This includes selling copies, offering a
+paid service, advertising-supported hosting, in-app monetization, paid
+bundles, or incorporating covered material into a commercial product. The
+rights holder retains the exclusive right to commercialize the original
+covered material. No ownership is transferred. A breach terminates these
+permissions. Statutory exceptions and rights granted under the applicable
+platform terms are unaffected.
+
+Third-party fonts and QR code software retain their original licenses.
+See client/src/licenses.txt and client/src/qrcode.js. The covered material
+is provided as is without warranties, to the extent permitted by law.
+
+繁體中文摘要
+
+本儲存庫的原創內容僅授權非商業使用、研究、執行、複製、修改及分享。
+散布時須保留本授權及著作權聲明、標示修改，並沿用相同的非商業條件。
+原創部分的商用權由權利人保留。不得販售、靠廣告或內購營利，或整合至商業產品。
+字型及 QR Code 元件適用其各自授權。本授權不涉及後端、帳號資料或商標權。
